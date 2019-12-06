@@ -15,3 +15,6 @@ Runs command: sudo log collect --output unifLogs.logarchive
 #### Information Gathered in this Report:
 The entirety of the unified log from when it was implemented in 2016
 
+#### Sample Output:
+![Unified Logs Sample Output](https://i.imgur.com/xXVY8ld.jpg)
+
