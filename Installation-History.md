@@ -1,7 +1,7 @@
 # Installation History
 
 #### Overview:
-Backs up /Library/Receipts/InstallHistory.plist, which is a log of all2 software & update installations to the system.
+Backs up /Library/Receipts/InstallHistory.plist, which is a log of all software & update installations to the system.
 
 #### Method Implementation:
 When making copies of information for forensic analysis on macOS using the ‘cp’ command, you must use the -p flag to preserve the metadata of the file.
