@@ -1,1 +1,1 @@
-Heres the Wiki. It contains information about the implemented functions. 
+Heres the Wiki. It contains information about the implemented functions. The pages are listed in the sidebar. --->
