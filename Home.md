@@ -1,1 +1,1 @@
-Welcome to the macOS-CatalinaForensicsTool wiki!
+Heres the Wiki. It contains information about the implemented functions. 
