@@ -37,14 +37,14 @@ getMetaData
 1. Get list of paths of all objects in a folder recursively.
 2. Create a plist for storage of all metadata. metadata.plist
 3. Iterate over the list of paths. Set a equal to index of path in list. With each path.
-    a. Create a temporary plist file that contains the contents of the items metadata using the command:
+    1. Create a temporary plist file that contains the contents of the items metadata using the command:
         • mdls <path to file> -plist /tmp.plist
-    b. Use PlistBuddy to import /tmp.plist as a value in metadata.plist
-        i. Create a key in metadata.plist with the value of a, as to avoid issues from duplicate filenames.
+    2. Use PlistBuddy to import /tmp.plist as a value in metadata.plist
+        1. Create a key in metadata.plist with the value of a, as to avoid issues from duplicate filenames.
             • /usr/libexec/PlistBuddy -c "Add :<value of a> dict" metadata.plist
-        ii. As the metadata does not include the full disk path of each item, add that manually as a value in the dictionary at ‘a’ for a key named “FilePath”.
+        2. As the metadata does not include the full disk path of each item, add that manually as a value in the dictionary at ‘a’ for a key named “FilePath”.
             • /usr/libexec/PlistBuddy -c "Add :<value of a>:FilePath string <full path>" metadata.plist
-        iii. Finally, merge the metadata dictionary contained in tmp.plist into key ‘a’ of metadata.plist
+        3. Finally, merge the metadata dictionary contained in tmp.plist into key ‘a’ of metadata.plist
             • /usr/libexec/PlistBuddy -c "Merge tmp.plist :<value of a> " metadata.plist
 
 #### Information Contained in this Report:
